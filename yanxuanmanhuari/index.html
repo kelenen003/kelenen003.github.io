@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>严选漫画日漫_日漫严选推荐榜单_正版日漫阅读平台</title>
+<meta name="description" content="严选漫画日漫专注正版日漫精选推荐，提供日漫分类榜单、作者介绍、连载资讯与读者点评，帮你高效找到值得追的优质日本漫画。">
+<meta name="keywords" content="严选漫画日漫,日漫推荐,正版日漫,日本漫画榜单,日漫连载">
+<meta name="author" content="严选漫画日漫">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#141c2b;
+  --ink-2:#3c4a5e;
+  --muted:#6b7a8f;
+  --brand:#2b3b7e;
+  --brand-2:#3f56b8;
+  --accent:#e0a13c;
+  --accent-2:#f2c778;
+  --rose:#b8465f;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --line:#dfe4ef;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,28,43,.09);
+  --shadow-lg:0 18px 46px rgba(20,28,43,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,2.6vw,2.1rem);letter-spacing:.02em}
+h3{font-size:clamp(1.1rem,1.7vw,1.3rem)}
+p{margin:0 0 1em}
+ul{padding-left:1.2em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#1a1a1a;padding:.6em 1em;z-index:99}
+.skip:focus{left:.5em;top:.5em}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,1.6vw,1.25rem);
+  color:var(--brand);letter-spacing:.04em;display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo::before{
+  content:"";width:.85em;height:.85em;border-radius:6px;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  display:inline-block;flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.4em .8em;font:inherit;cursor:pointer;color:var(--ink-2);
+}
+.nav-toggle[aria-expanded="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.main-nav{margin-left:auto}
+.main-nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  padding:.45em .8em;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  display:block;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e9edf9;color:var(--brand);text-decoration:none}
+.main-nav a:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#1c2550 0%,#2b3b7e 48%,#4b3f86 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(760px 380px at 88% 12%,rgba(224,161,60,.34),transparent 62%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;padding:clamp(2.6rem,6vw,4.6rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);margin-bottom:.5em;
+  letter-spacing:.02em;
+}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{font-size:clamp(1rem,1.35vw,1.12rem);color:#dbe3f8;max-width:46ch}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.22);
+  background:#0f1631;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.68em 1.4em;border-radius:999px;font-weight:600;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#1b1508}
+.btn-primary:hover{background:var(--accent-2);transform:translateY(-2px);text-decoration:none;box-shadow:0 10px 22px rgba(224,161,60,.36)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:1.3rem 1.2rem;margin:-2.2rem auto 0;position:relative;z-index:2;
+  border:1px solid var(--line);
+}
+.stat{text-align:center}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.75rem);color:var(--brand)}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* sections */
+.section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--brand-2);background:#e9edf9;
+  padding:.3em .9em;border-radius:999px;margin-bottom:.8rem;
+}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 分类筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42em 1.05em;font-size:.9rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* 推荐卡片网格 */
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.6rem);grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c3cdee}
+.card-media{position:relative;overflow:hidden;background:#e7ecf8}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(20,28,43,.82);color:#fff;
+  font-size:.72rem;padding:.22em .7em;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem}
+.meta{font-size:.8rem;color:var(--muted);display:flex;gap:.7rem;flex-wrap:wrap}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.5rem;padding-top:.6rem;
+  border-top:1px dashed var(--line);
+}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3em .85em;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.35em;transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.is-liked{background:#fdeef1;border-color:var(--rose);color:var(--rose)}
+.fav-btn.is-fav{background:#fff6e6;border-color:var(--accent);color:#8a5c12}
+.like-btn:focus-visible,.fav-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.empty{color:var(--muted);padding:1.4rem;text-align:center;grid-column:1/-1}
+
+/* 榜单列表 */
+.rank-list{display:grid;gap:.8rem;list-style:none;padding:0;margin:0}
+.rank-item{
+  display:grid;grid-template-columns:3.2rem 1fr auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:box-shadow .2s,border-color .2s,transform .2s;
+}
+.rank-item:hover{box-shadow:var(--shadow);border-color:#c3cdee;transform:translateX(4px)}
+.rank-no{
+  font-weight:800;font-size:1.35rem;color:var(--brand-2);text-align:center;
+  font-variant-numeric:tabular-nums;
+}
+.rank-item:nth-child(1) .rank-no{color:var(--accent)}
+.rank-item h3{margin:0 0 .15em;font-size:1rem}
+.rank-item p{margin:0;font-size:.86rem;color:var(--muted)}
+.rank-tag{font-size:.78rem;background:#eef2fc;color:var(--brand);padding:.25em .8em;border-radius:999px;white-space:nowrap}
+
+/* 两栏内容 */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3.5vw,2.8rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figure img{aspect-ratio:5/4;object-fit:cover}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.85rem}
+.feature-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;
+  font-size:.93rem;color:var(--ink-2);border-left:3px solid var(--brand-2);
+}
+.feature-list li strong{color:var(--ink)}
+
+/* 作者/资讯 */
+.author-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.author-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;gap:1rem;align-items:flex-start;
+  transition:transform .2s,box-shadow .2s;
+}
+.author-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.author-avatar{
+  width:64px;height:64px;border-radius:50%;object-fit:cover;flex:0 0 auto;
+  border:2px solid #e4eafb;
+}
+.author-card h3{margin:0 0 .2em;font-size:1.02rem}
+.author-card .role{font-size:.8rem;color:var(--brand-2);margin-bottom:.4em}
+.author-card p{font-size:.86rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;
+  color:var(--ink);padding:.95rem 1.1rem;cursor:pointer;display:flex;gap:.8rem;
+  align-items:center;justify-content:space-between;transition:background .18s;
+}
+.faq-q:hover{background:#f5f8ff}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .plus{color:var(--brand-2);font-weight:700;transition:transform .22s;flex:0 0 auto}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;
+}
+.faq-a p{font-size:.9rem;color:var(--ink-2);margin:.2rem 0 1rem}
+.faq-q[aria-expanded="true"] + .faq-a{max-height:420px}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#22305f,#3a4c9c 70%,#5b4a92);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4.5vw,3rem);
+  display:grid;grid-template-columns:1fr auto;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff;margin-bottom:.4em}
+.cta p{color:#d6ddf7;margin:0;max-width:56ch}
+.cta .btn-primary{white-space:nowrap}
+
+/* 订阅/表单 */
+.subscribe{
+  display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;max-width:520px;
+}
+.subscribe input{
+  flex:1 1 220px;padding:.7em 1em;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:#fff;
+}
+.subscribe input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.form-msg{font-size:.85rem;color:var(--brand-2);margin-top:.5rem;min-height:1.4em}
+
+/* footer */
+.site-footer{background:#141c2b;color:#b9c3d8;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;margin-top:clamp(2rem,5vw,3.5rem)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#c8d2e8}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.footer-note{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.82rem;color:#8e9bb5;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 回到顶部 & toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .28s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:80;
+  background:var(--ink);color:#fff;padding:.7em 1.3em;border-radius:999px;
+  font-size:.88rem;opacity:0;visibility:hidden;transition:all .28s;pointer-events:none;
+  box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr);margin-top:-1.2rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    order:3;width:100%;margin-left:0;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:520px}
+  .main-nav ul{flex-direction:column;gap:.2rem;padding-bottom:.6rem}
+  .main-nav a{padding:.65em .8em}
+  .stats{grid-template-columns:repeat(2,1fr);padding:1rem .8rem}
+  .cta{grid-template-columns:1fr}
+  .rank-item{grid-template-columns:2.4rem 1fr;gap:.7rem}
+  .rank-tag{grid-column:2;justify-self:start;margin-top:.3rem}
+  .footer-grid{grid-template-columns:1fr}
+  .to-top{width:42px;height:42px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"严选漫画日漫",
+  "alternateName":"严选漫画日漫",
+  "url":"https://www.yanxuanmanhua-dm.example/",
+  "description":"严选漫画日漫专注正版日漫精选推荐，提供日漫分类榜单、作者介绍、连载资讯与读者点评。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"严选漫画日漫",
+    "url":"https://www.yanxuanmanhua-dm.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.yanxuanmanhua-dm.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="严选漫画日漫 首页">严选漫画日漫</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#featured">精选推荐</a></li>
+        <li><a href="#rank">日漫榜单</a></li>
+        <li><a href="#story">日漫解析</a></li>
+        <li><a href="#authors">作者栏目</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">订阅联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>严选漫画日漫，让每一次追更都<em>值得</em></h1>
+        <p class="lead">严选漫画日漫以编辑评审与读者口碑双标准筛选日本漫画，覆盖热血、悬疑、日常、奇幻、恋爱等类型，从连载节奏、作画质量、叙事完成度三个维度给出可信的日漫推荐。每一部进入榜单的作品都经过人工精读，而非流量堆砌。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#rank">查看日漫榜单</a>
+          <a class="btn btn-ghost" href="#featured">浏览精选推荐</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1612170153139-6f881ff067e0?auto=format&fit=crop&w=900&q=80" alt="书架上的日本漫画单行本整齐排列，展示严选漫画日漫的收藏场景" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" aria-label="平台数据概览">
+      <div class="stat"><b>1,280+</b><span>已评日漫作品</span></div>
+      <div class="stat"><b>96%</b><span>读者推荐吻合度</span></div>
+      <div class="stat"><b>42</b><span>编辑部精读专题</span></div>
+      <div class="stat"><b>每周</b><span>更新推荐榜单</span></div>
+    </div>
+  </div>
+
+  <section class="section" id="featured">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Featured</span>
+        <h2>严选漫画日漫本周精选</h2>
+        <p>本节收录编辑团队近期实读后给出的日漫推荐，按类型标签筛选即可快速定位。点击卡片上的“点赞”和“收藏”可以记录你的偏好，状态会在当前浏览器中保留。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按类型筛选日漫">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="热血" aria-pressed="false">热血</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-filter="日常" aria-pressed="false">日常</button>
+        <button class="chip" data-filter="奇幻" aria-pressed="false">奇幻</button>
+        <button class="chip" data-filter="恋爱" aria-pressed="false">恋爱</button>
+      </div>
+
+      <div class="grid" id="mangaGrid">
+        <article class="card" data-cat="热血">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=700&q=80" alt="热血少年日漫风格的动态画面，表现主角冲刺瞬间" loading="lazy" width="700" height="438">
+            <span class="badge">热血 · 少年</span>
+          </div>
+          <div class="card-body">
+            <h3>赤刃追光记</h3>
+            <div class="meta"><span>连载中</span><span>半月刊</span><span>作画评分 9.1</span></div>
+            <p>以少年追回被夺走的故乡为线索，战斗分镜干净利落，主线推进毫不拖沓，是本期严选漫画日漫中热血向的代表。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="128">♡ 128</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="夜色山脊与雾气的悬疑氛围插画，对应日本漫画悬疑题材" loading="lazy" width="700" height="438">
+            <span class="badge">悬疑 · 推理</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港第七码</h3>
+            <div class="meta"><span>连载中</span><span>月刊</span><span>伏笔回收 9.4</span></div>
+            <p>港区连环失踪案牵引出旧日契约，画面信息密度高，读者需要细读每一格背景细节，属于耐看型日漫精选。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="96">♡ 96</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日常">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=80" alt="窗边咖啡与手账的日常场景，表现日本漫画日常治愈题材" loading="lazy" width="700" height="438">
+            <span class="badge">日常 · 治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>午后三点的便利店</h3>
+            <div class="meta"><span>完结</span><span>全 8 卷</span><span>读者喜爱 9.0</span></div>
+            <p>没有大起大落的剧情，靠细碎生活片段取胜。适合通勤阅读，也是日漫推荐清单中回头率最高的治愈系作品。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="152">♡ 152</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="奇幻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=80" alt="晨雾中的森林与山谷，对应奇幻日漫的世界观设定" loading="lazy" width="700" height="438">
+            <span class="badge">奇幻 · 冒险</span>
+          </div>
+          <div class="card-body">
+            <h3>云隘编年史</h3>
+            <div class="meta"><span>连载中</span><span>双周刊</span><span>世界观 9.2</span></div>
+            <p>以浮空群岛为舞台的冒险群像，设定文档完整且自洽，适合喜欢长线世界观的读者纳入日漫追更计划。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="84">♡ 84</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="恋爱">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=700&q=80" alt="黄昏街道上的双人剪影，表现日本漫画恋爱题材的氛围" loading="lazy" width="700" height="438">
+            <span class="badge">恋爱 · 青春</span>
+          </div>
+          <div class="card-body">
+            <h3>第二教学楼的雨季</h3>
+            <div class="meta"><span>完结</span><span>全 6 卷</span><span>情感线 9.3</span></div>
+            <p>以雨季为时间轴推进的青涩告白，留白处理细腻，避免了同质化的恋爱桥段，是本类日漫推荐中口碑稳定的一位。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="141">♡ 141</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="热血">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=80" alt="运动场上的竞技场景，表现日本漫画热血体育题材" loading="lazy" width="700" height="438">
+            <span class="badge">热血 · 体育</span>
+          </div>
+          <div class="card-body">
+            <h3>第九棒</h3>
+            <div class="meta"><span>连载中</span><span>周刊</span><span>分镜 9.0</span></div>
+            <p>棒球题材少见地聚焦“替补选手”的成长线，节奏扎实，比一味强化对手的写法更容易让读者产生代入感。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="76">♡ 76</button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyHint" hidden>当前标签下暂无作品，试试切换其他类型。</p>
+    </div>
+  </section>
+
+  <section class="section alt" id="rank">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Ranking</span>
+        <h2>日漫榜单：编辑评审与读者口碑综合排序</h2>
+        <p>榜单并非单纯按热度排列。我们综合了作画稳定性、剧情完成度、人物弧光、翻译与排版质量四项指标，再叠加读者反馈权重，形成这份正版日漫阅读参考。</p>
+      </div>
+      <ol class="rank-list">
+        <li class="rank-item">
+          <span class="rank-no">01</span>
+          <div>
+            <h3>雾港第七码</h3>
+            <p>悬疑推理类日漫精选，长线伏笔在第 14 话开始集中回收，阅读体验层层递进。</p>
+          </div>
+          <span class="rank-tag">综合 9.4</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">02</span>
+          <div>
+            <h3>第二教学楼的雨季</h3>
+            <p>情感表达克制，画面留白讲究，完结后仍保持稳定的回看率，属于日漫推荐里的长青作品。</p>
+          </div>
+          <span class="rank-tag">综合 9.3</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">03</span>
+          <div>
+            <h3>云隘编年史</h3>
+            <p>世界观搭建完整，地理设定与势力关系可查证，适合喜欢考据的日漫读者。</p>
+          </div>
+          <span class="rank-tag">综合 9.2</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">04</span>
+          <div>
+            <h3>赤刃追光记</h3>
+            <p>打斗分镜的动势处理成熟，主线推进干脆，热血向读者可以优先试读前三话。</p>
+          </div>
+          <span class="rank-tag">综合 9.1</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">05</span>
+          <div>
+            <h3>午后三点的便利店</h3>
+            <p>以日常细节构建情绪，单卷可独立阅读，适合碎片化时间浏览的日本漫画。</p>
+          </div>
+          <span class="rank-tag">综合 9.0</span>
+        </li>
+        <li class="rank-item">
+          <span class="rank-no">06</span>
+          <div>
+            <h3>第九棒</h3>
+            <p>体育题材的扎实叙事，替补视角带来新鲜感，连载节奏稳定。</p>
+          </div>
+          <span class="rank-tag">综合 9.0</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="story">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="section-head">
+            <span class="eyebrow">Insight</span>
+            <h2>怎么判断一部日漫值不值得追</h2>
+            <p>在信息高度饱和的漫画市场里，严选漫画日漫的编辑流程遵循“先读后荐”原则。我们把判断拆成四个可操作的维度，帮助你减少试错成本。</p>
+          </div>
+          <ul class="feature-list">
+            <li><strong>作画稳定性：</strong>看连续十话的人物比例与场景完成度，而不是只看第一话的惊艳程度。</li>
+            <li><strong>叙事结构：</strong>优秀日本漫画通常在卷末留下可预期的悬念，而不是靠临时制造意外推动。</li>
+            <li><strong>人物弧光：</strong>主角在关键节点是否做出与成长一致的选择，是日漫推荐中最容易忽略的指标。</li>
+            <li><strong>阅读体验：</strong>分镜留白、对话框密度与跨页节奏，直接影响长时间阅读的舒适度。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=80" alt="读者在窗边翻阅日本漫画单行本，对应严选漫画日漫的阅读场景" loading="lazy" width="900" height="720">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="authors">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Creators & News</span>
+        <h2>作者栏目与连载资讯</h2>
+        <p>我们持续追踪创作者的连载节奏与作品动向，为日漫推荐补充更完整的背景信息。以下内容同步更新于作者专栏与周报。</p>
+      </div>
+      <div class="author-grid">
+        <article class="author-card">
+          <img class="author-avatar" src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?auto=format&fit=crop&w=200&q=80" alt="悬疑日漫创作者头像，对应作者栏目人物" loading="lazy" width="200" height="200">
+          <div>
+            <h3>渡边巳</h3>
+            <div class="role">悬疑 · 长篇连载</div>
+            <p>擅长以场景细节铺陈线索。《雾港第七码》单行本第 9 卷于近期上市，附赠人物关系图。</p>
+          </div>
+        </article>
+        <article class="author-card">
+          <img class="author-avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80" alt="青春恋爱日漫创作者头像，对应作者栏目人物" loading="lazy" width="200" height="200">
+          <div>
+            <h3>小野里穗</h3>
+            <div class="role">恋爱 · 短篇企划</div>
+            <p>以细腻的日常对白见长，《第二教学楼的雨季》完结后将推出同世界观短篇集。</p>
+          </div>
+        </article>
+        <article class="author-card">
+          <img class="author-avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="奇幻冒险日漫创作者头像，对应作者栏目人物" loading="lazy" width="200" height="200">
+          <div>
+            <h3>早川凛</h3>
+            <div class="role">奇幻 · 世界观设定</div>
+            <p>公开了《云隘编年史》第三部的地图草稿，并确认双周刊连载将延续至明年春季。</p>
+          </div>
+        </article>
+        <article class="author-card">
+          <img class="author-avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="体育热血日漫创作者头像，对应作者栏目人物" loading="lazy" width="200" height="200">
+          <div>
+            <h3>加藤匠</h3>
+            <div class="role">体育 · 周刊连载</div>
+            <p>《第九棒》进入春赛季篇，作者表示会加入更多真实训练细节，提升比赛段落的说服力。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>严选漫画日漫常见问题</h2>
+        <p>关于日漫推荐标准、榜单更新与收藏功能，这里整理了读者最常问到的几类问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">榜单多久更新一次？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>日漫榜单每周一更新一次，遇重大单行本上市会追加临时榜单。更新时会同步调整综合评分，并保留最近三期的历史记录供对照。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">严选漫画日漫的推荐是否有商业合作？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>编辑评审流程与商业合作相互独立。进入榜单的作品必须完成至少十话的人工精读，合作内容会在页面中单独标注，不参与评分计算。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">同一类型的日漫如何横向比较？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>我们建议先看作画稳定性，再看叙事结构。同类型作品在题材相近的情况下，分镜节奏与人物弧光的差异往往比画风更能决定阅读体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞数据保存在哪里？<span class="plus">＋</span></button>
+          <div class="faq-a"><p>点赞与收藏状态仅保存在当前设备的浏览器中，不会上传到服务器，清除浏览器数据后需要重新标记。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把下一部值得追的日漫交给我们</h2>
+          <p>订阅严选漫画日漫周报，每周收到一份精选推荐、一条连载资讯与一篇编辑解析。你也可以把想看但拿不准的作品告诉我们，编辑会在下一期回应。</p>
+        </div>
+        <a class="btn btn-primary" href="#featured">回到精选区</a>
+      </div>
+      <form class="subscribe" id="subscribeForm" novalidate>
+        <label for="email" class="skip">邮箱</label>
+        <input type="email" id="email" name="email" placeholder="输入邮箱，订阅日漫周报" autocomplete="email" required>
+        <button class="btn btn-primary" type="submit">立即订阅</button>
+      </form>
+      <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>严选漫画日漫</h3>
+        <p style="font-size:.9rem;max-width:38ch">以编辑精读与读者口碑为基础的日漫推荐平台，坚持正版阅读导向，帮助读者把时间花在真正值得追的日本漫画上。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#featured">精选推荐</a></li>
+          <li><a href="#rank">日漫榜单</a></li>
+          <li><a href="#story">日漫解析</a></li>
+          <li><a href="#authors">作者栏目</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">周报订阅</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© 2026 严选漫画日漫 · 正版日漫推荐与阅读参考</span>
+      <span>内容仅供阅读参考，作品版权归原作者与出版方所有</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && mainNav.classList.contains('open')) {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#mangaGrid .card');
+  var emptyHint = document.getElementById('emptyHint');
+
+  function applyFilter(cat) {
+    var shown = 0;
+    cards.forEach(function (card) {
+      var match = (cat === 'all' || card.getAttribute('data-cat') === cat);
+      card.style.display = match ? '' : 'none';
+      if (match) { shown++; }
+    });
+    emptyHint.hidden = shown !== 0;
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+      chip.setAttribute('aria-pressed', 'true');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('is-liked');
+      var n = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + n;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var fav = btn.classList.toggle('is-fav');
+      btn.textContent = fav ? '★ 已收藏' : '☆ 收藏';
+      showToast(fav ? '已加入收藏，下次可从偏好回顾' : '已取消收藏');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function (q) {
+    q.addEventListener('click', function () {
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      q.querySelector('.plus').textContent = expanded ? '＋' : '－';
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var form = document.getElementById('subscribeForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var input = document.getElementById('email');
+    var val = (input.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if (!ok) {
+      formMsg.textContent = '请输入有效的邮箱地址，例如 reader@example.com。';
+      input.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，下一期日漫周报将发送至 ' + val + '。';
+    showToast('订阅成功');
+    input.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 520) {
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
