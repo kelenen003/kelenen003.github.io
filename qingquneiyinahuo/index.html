@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>情趣内衣拿货网站_一件代发源头货源_批发厂家直供</title>
+<meta name="description" content="情趣内衣拿货网站，专注B2B源头批发与一件代发，覆盖蕾丝、制服、睡衣等全品类，支持网店与实体店低价拿货，提供选品指导与售后支持。">
+<meta name="keywords" content="情趣内衣拿货网站,情趣内衣批发,一件代发,源头货源,厂家直供">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="情趣内衣拿货网站_一件代发源头货源_批发厂家直供">
+<meta property="og:description" content="情趣内衣拿货网站，专注B2B源头批发与一件代发，覆盖蕾丝、制服、睡衣等全品类，支持低价拿货与一件代发。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#b3245c;
+    --brand-dark:#7d1740;
+    --brand-soft:#fdeef4;
+    --accent:#f2a03d;
+    --ink:#1d2230;
+    --ink-2:#4b5364;
+    --ink-3:#7b8496;
+    --line:#e8e2e7;
+    --bg:#faf7f9;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 22px rgba(125,23,64,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-dark);text-decoration:none}
+  a:hover{color:var(--brand)}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+  h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+  p{margin:0 0 1em;color:var(--ink-2)}
+  .wrap{width:min(1180px,92vw);margin:0 auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+  .skip:focus{left:0}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.06rem;letter-spacing:.02em;color:var(--brand-dark)}
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),#e0559a);
+    color:#fff;display:grid;place-items:center;font-size:.85rem;box-shadow:0 4px 12px rgba(179,36,92,.35);
+  }
+  .nav-links{display:flex;gap:.3rem;margin-left:auto;flex-wrap:wrap}
+  .nav-links a{
+    padding:.45rem .7rem;border-radius:8px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+    transition:background .2s,color .2s;
+  }
+  .nav-links a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+  .nav-toggle{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+    padding:.5rem .85rem;border-radius:10px;font-size:.9rem;font-weight:700;cursor:pointer;
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block}
+    .nav-links{
+      display:none;flex-direction:column;width:100%;margin:0;padding:.4rem 0 .8rem;
+      border-top:1px solid var(--line);
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{padding:.7rem .6rem;border-bottom:1px solid var(--line)}
+    .nav{flex-wrap:wrap}
+  }
+  @media (max-width:1024px) and (min-width:769px){
+    .nav-links a{font-size:.88rem;padding:.4rem .5rem}
+  }
+
+  /* hero */
+  .hero{
+    background:linear-gradient(160deg,#fff1f6 0%,#f7f2ff 55%,#eef6ff 100%);
+    border-bottom:1px solid var(--line);
+    padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3.2rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+  .hero h1{font-size:clamp(1.6rem,3.6vw,2.5rem);color:var(--ink)}
+  .hero h1 span{color:var(--brand)}
+  .hero .lead{font-size:clamp(.98rem,1.5vw,1.1rem);color:var(--ink-2);max-width:46ch}
+  .hero-btns{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;border:0;cursor:pointer;
+    padding:.72rem 1.25rem;border-radius:11px;font-weight:700;font-size:.96rem;
+    transition:transform .15s,box-shadow .2s,background .2s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(179,36,92,.28)}
+  .btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+  .btn-ghost{background:#fff;color:var(--brand-dark);border:1.5px solid var(--brand-soft);box-shadow:var(--shadow)}
+  .btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+  .hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(125,23,64,.15);background:#fff}
+  .hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.4rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+  .stat b{display:block;font-size:1.35rem;color:var(--brand)}
+  .stat span{font-size:.85rem;color:var(--ink-3)}
+  @media (max-width:820px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-figure{order:-1}
+  }
+
+  /* generic section */
+  section{padding:clamp(2.2rem,4.5vw,3.6rem) 0}
+  .sec-head{max-width:60ch;margin-bottom:1.6rem}
+  .sec-head .eyebrow{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--brand);background:var(--brand-soft);padding:.25rem .7rem;border-radius:99px;margin-bottom:.7rem}
+  .sec-tag{font-size:.86rem;color:var(--ink-3)}
+
+  /* category grid */
+  .cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem}
+  .cat-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+    cursor:pointer;text-align:left;padding:0;
+  }
+  .cat-card:hover, .cat-card:focus-visible{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand)}
+  .cat-card.active{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+  .cat-card .thumb{aspect-ratio:4/3;background:linear-gradient(135deg,#ffe9f2,#efe6ff);overflow:hidden}
+  .cat-card .thumb img{width:100%;height:100%;object-fit:cover}
+  .cat-card .body{padding:.85rem .95rem 1rem}
+  .cat-card h3{margin:0 0 .3rem;font-size:1rem}
+  .cat-card p{font-size:.86rem;margin:0;color:var(--ink-3)}
+
+  /* filter bar */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:99px;padding:.42rem .9rem;
+    font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search{
+    margin-left:auto;display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+    border-radius:99px;padding:.35rem .5rem .35rem .9rem;
+  }
+  .search input{border:0;background:transparent;font-size:.9rem;padding:.3rem;min-width:12ch;width:clamp(12ch,22vw,20ch)}
+  .search button{border:0;background:var(--brand);color:#fff;border-radius:99px;padding:.35rem .8rem;font-size:.85rem;font-weight:700;cursor:pointer}
+  .result-note{font-size:.86rem;color:var(--ink-3);margin-bottom:1rem}
+  @media (max-width:640px){.search{margin-left:0;width:100%} .search input{width:100%}}
+
+  /* product grid */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.1rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(125,23,64,.12)}
+  .card .imgwrap{aspect-ratio:3/4;overflow:hidden;background:#f4eef3}
+  .card .imgwrap img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .card:hover .imgwrap img{transform:scale(1.05)}
+  .card .content{padding:.85rem 1rem 1rem;display:flex;flex-direction:column;flex:1}
+  .badge{display:inline-block;font-size:.73rem;font-weight:800;color:var(--brand);background:var(--brand-soft);padding:.15rem .55rem;border-radius:6px;margin-bottom:.45rem;align-self:flex-start}
+  .card h3{font-size:1rem;margin:0 0 .35rem}
+  .card .desc{font-size:.86rem;color:var(--ink-3);margin:0 0 .7rem}
+  .price{font-weight:800;color:var(--brand-dark);font-size:1rem}
+  .price small{font-weight:600;color:var(--ink-3);font-size:.78rem}
+  .card .actions{display:flex;gap:.45rem;margin-top:.8rem;flex-wrap:wrap}
+  .mini{
+    border:1px solid var(--line);background:#fff;border-radius:9px;padding:.4rem .7rem;font-size:.82rem;
+    font-weight:700;color:var(--ink-2);cursor:pointer;display:inline-flex;gap:.3rem;align-items:center;transition:.2s;
+  }
+  .mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .mini.liked{background:#ffe9f1;border-color:var(--brand);color:var(--brand-dark)}
+  .mini.saved{background:#fff5e4;border-color:var(--accent);color:#9a5b00}
+  .empty{padding:2rem;text-align:center;color:var(--ink-3);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+  /* process */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;counter-reset:s}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.1rem 1.2rem;position:relative}
+  .step::before{
+    counter-increment:s;content:counter(s);
+    display:grid;place-items:center;width:32px;height:32px;border-radius:9px;
+    background:linear-gradient(135deg,var(--brand),#e0559a);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:.6rem;
+  }
+  .step h3{font-size:1rem;margin:0 0 .35rem}
+  .step p{font-size:.87rem;margin:0}
+
+  /* two column info */
+  .split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+  @media (max-width:820px){.split{grid-template-columns:1fr}}
+  .info-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem}
+  .info-list{list-style:none;padding:0;margin:0}
+  .info-list li{padding:.6rem 0;border-bottom:1px dashed var(--line);font-size:.92rem;color:var(--ink-2)}
+  .info-list li:last-child{border-bottom:0}
+  .info-list strong{color:var(--ink)}
+
+  /* faq */
+  .faq{display:grid;gap:.65rem}
+  details.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;transition:border-color .2s}
+  details.faq-item[open]{border-color:var(--brand)}
+  details.faq-item summary{
+    cursor:pointer;list-style:none;padding:.8rem 0;font-weight:700;font-size:.96rem;color:var(--ink);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  details.faq-item summary::-webkit-details-marker{display:none}
+  details.faq-item summary::after{content:"+";color:var(--brand);font-size:1.2rem;font-weight:800;transition:transform .2s}
+  details.faq-item[open] summary::after{transform:rotate(45deg)}
+  details.faq-item p{font-size:.9rem;margin:0 0 .9rem}
+
+  /* testimonial */
+  .quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem}
+  .quote{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:1rem 1.1rem}
+  .quote p{font-size:.9rem;margin:0 0 .6rem}
+  .quote cite{font-style:normal;font-size:.82rem;color:var(--ink-3);font-weight:700}
+
+  /* cta band */
+  .cta{
+    background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,#e0559a);
+    color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);text-align:center;
+  }
+  .cta h2{color:#fff}
+  .cta p{color:rgba(255,255,255,.9);max-width:56ch;margin:0 auto 1.2rem}
+  .cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+  .cta .btn-ghost:hover{background:rgba(255,255,255,.24)}
+
+  /* footer */
+  footer.site{background:#1c1520;color:#d9c8d4;margin-top:2.6rem;padding:2.4rem 0 1.4rem;font-size:.9rem}
+  footer.site a{color:#f0cfe0}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:1.6rem}
+  @media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+  footer h3{color:#fff;font-size:.96rem;margin-bottom:.7rem}
+  footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#9e8b98;font-size:.82rem}
+
+  /* toast + modal + top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#1d2230;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:.28s;z-index:90;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .modal{position:fixed;inset:0;background:rgba(20,12,18,.55);display:none;place-items:center;z-index:80;padding:1rem}
+  .modal.open{display:grid}
+  .modal-box{background:#fff;border-radius:16px;max-width:480px;width:100%;padding:1.4rem;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+  .modal-box h3{margin-top:0}
+  .modal-box .close{float:right;border:0;background:var(--brand-soft);color:var(--brand-dark);width:32px;height:32px;border-radius:50%;font-size:1rem;cursor:pointer;font-weight:800}
+  .to-top{
+    position:fixed;right:1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;border:0;
+    background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(179,36,92,.35);
+    opacity:0;pointer-events:none;transition:.25s;z-index:70;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"情趣内衣拿货网站",
+      "url":"https://www.example.com/",
+      "description":"专注B2B源头批发的在内衣拿货平台，提供蕾丝、制服、睡衣等品类的一件代发与厂家直供服务。",
+      "areaServed":"CN",
+      "contactPoint":{"@type":"ContactPoint","contactType":"商务合作","availableLanguage":"zh-CN"}
+    },
+    {
+      "@type":"WebSite",
+      "name":"情趣内衣拿货网站",
+      "url":"https://www.example.com/",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"情趣内衣拿货网站支持一件代发吗？","acceptedAnswer":{"@type":"Answer","text":"支持。平台与多家源头工厂系统对接，支持单品一件代发、批量混批，订单自动同步物流单号。"}},
+        {"@type":"Question","name":"拿货价格与数量门槛怎么算？","acceptedAnswer":{"@type":"Answer","text":"按款式与工艺分为阶梯价，单款3件起可享批发价，整手打包价更低，具体以商品页阶梯表为准。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="logo"><span class="mark" aria-hidden="true">拿货</span>情趣内衣拿货网站</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#categories">货源品类</a>
+      <a href="#products">热销货款</a>
+      <a href="#process">拿货流程</a>
+      <a href="#dropship">一件代发</a>
+      <a href="#quality">品质与售后</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">合作咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>情趣内衣拿货网站：<span>源头批发</span>与一件代发一站搞定</h1>
+        <p class="lead">面向网店卖家、直播团队、实体门店与社群的B2B货源平台。情趣内衣拿货网站聚合多家工厂直供款，覆盖蕾丝、制服、睡衣、塑形等主流系列，支持小单试水、混批拿货与一件代发，帮助买家把选品与补货做得更轻、更快。</p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#products">查看热销货款</a>
+          <a class="btn btn-ghost" href="#contact">获取拿货价目</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1200+</b><span>在售款式SKU</span></div>
+          <div class="stat"><b>3件</b><span>起享批发阶梯价</span></div>
+          <div class="stat"><b>24h</b><span>代发订单同步出单</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1591369822096-ffd140ec948f?auto=format&fit=crop&w=900&q=70" alt="情趣内衣拿货网站的蕾丝内衣陈列，展示源头厂家直供的批发款式" loading="eager" width="900" height="640">
+      </figure>
+    </div>
+  </section>
+
+  <section id="categories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">货源品类</span>
+        <h2>情趣内衣拿货网站的主要货源结构</h2>
+        <p>不同渠道对款式的敏感度差异很大：网店更看重款式更新速度，直播团队偏爱镜头表现力强的版型，实体门店则更关注尺码齐全与翻单稳定。情趣内衣拿货网站据此把货源拆成六大系列，方便按渠道快速匹配。点击分类可直接筛选下方货款。</p>
+      </div>
+      <div class="cats" id="catGrid">
+        <button class="cat-card" data-cat="蕾丝系列" type="button">
+          <span class="thumb"><img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=600&q=70" alt="情趣内衣蕾丝系列批发款，精致花边与镂空拼接设计" loading="lazy" width="600" height="450"></span>
+          <span class="body"><h3>蕾丝系列</h3><p>花边、镂空与网纱拼接，走量最稳的基础款，适合长期补货。</p></span>
+        </button>
+        <button class="cat-card" data-cat="制服角色" type="button">
+          <span class="thumb"><img src="https://images.unsplash.com/photo-1554151228-14d9def656e4?auto=format&fit=crop&w=600&q=70" alt="制服角色类情趣内衣拿货款式，用于换装主题搭配" loading="lazy" width="600" height="450"></span>
+          <span class="body"><h3>制服角色</h3><p>护士、校园、职场等主题款，话题性强，适合短视频投放。</p></span>
+        </button>
+        <button class="cat-card" data-cat="情侣睡衣" type="button">
+          <span class="thumb"><img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=600&q=70" alt="情侣睡衣类货源，柔软面料与宽松剪裁的居家款式" loading="lazy" width="600" height="450"></span>
+          <span class="body"><h3>情侣睡衣</h3><p>居家场景友好，复购率高，适合搭配礼盒组合销售。</p></span>
+        </button>
+        <button class="cat-card" data-cat="塑形内衣" type="button">
+          <span class="thumb"><img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=600&q=70" alt="塑形内衣拿货款，收腰与承托结构结合的功能型设计" loading="lazy" width="600" height="450"></span>
+          <span class="body"><h3>塑形内衣</h3><p>收腰、提臀、承托结构款，功能卖点清晰，客单价更高。</p></span>
+        </button>
+        <button class="cat-card" data-cat="丝袜配饰" type="button">
+          <span class="thumb"><img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=600&q=70" alt="丝袜与配饰类货源，作为情趣内衣搭配件统一供货" loading="lazy" width="600" height="450"></span>
+          <span class="body"><h3>丝袜配饰</h3><p>连裤袜、束腰、手套等搭配件，低门槛引流，提升连带率。</p></span>
+        </button>
+        <button class="cat-card" data-cat="礼盒套装" type="button">
+          <span class="thumb"><img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=600&q=70" alt="礼盒装情趣内衣批发款，成套组合便于节点营销" loading="lazy" width="600" height="450"></span>
+          <span class="body"><h3>礼盒套装</h3><p>成套包装与图文齐全，适合情人节、圣诞等节点营销。</p></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">热销货款</span>
+        <h2>本周情趣内衣拿货网站热销款清单</h2>
+        <p>以下款式均来自合作工厂的在产货源，价格随工艺、面料与包装差异浮动。可用标签筛选品类，或用搜索框输入面料、版型、适用场景等关键词快速定位。列表中的点赞与收藏状态仅记录在当前浏览器，方便你整理自己的选品单。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="全部" type="button">全部</button>
+        <button class="chip" data-filter="蕾丝系列" type="button">蕾丝系列</button>
+        <button class="chip" data-filter="制服角色" type="button">制服角色</button>
+        <button class="chip" data-filter="情侣睡衣" type="button">情侣睡衣</button>
+        <button class="chip" data-filter="塑形内衣" type="button">塑形内衣</button>
+        <button class="chip" data-filter="丝袜配饰" type="button">丝袜配饰</button>
+        <button class="chip" data-filter="礼盒套装" type="button">礼盒套装</button>
+        <form class="search" id="searchForm" role="search">
+          <label for="q" class="sr-only" style="position:absolute;left:-9999px">搜索货款</label>
+          <input id="q" name="q" type="search" placeholder="搜索面料 / 版型 / 场景" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 9 款货源</p>
+
+      <div class="grid" id="productGrid">
+        <article class="card" data-cat="蕾丝系列" data-tags="蕾丝 深V 聚拢 基础款">
+          <div class="imgwrap"><img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=600&q=70" alt="深V蕾丝聚拢内衣批发款，情趣内衣拿货网站基础走量单" loading="lazy" width="600" height="800"></div>
+          <div class="content">
+            <span class="badge">蕾丝系列</span>
+            <h3>深V蕾丝聚拢两件套</h3>
+            <p class="desc">弹力蕾丝配合软钢圈，尺码覆盖 S–XXL，适合长期稳定补货。</p>
+            <p class="price">¥18.6 <small>起 / 件</small></p>
+            <div class="actions">
+              <button class="mini like" type="button">点赞 <b>128</b></button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="制服角色" data-tags="制服 换装 主题 短视频">
+          <div class="imgwrap"><img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=600&q=70" alt="职场制服主题情趣内衣货源，用于换装主题拍摄" loading="lazy" width="600" height="800"></div>
+          <div class="content">
+            <span class="badge">制服角色</span>
+            <h3>职场制服风换装套装</h3>
+            <p class="desc">含上衣、裙装与领饰三件套，面料挺括，镜头表现力强。</p>
+            <p class="price">¥26.8 <small>起 / 套</small></p>
+            <div class="actions">
+              <button class="mini like" type="button">点赞 <b>96</b></button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="情侣睡衣" data-tags="睡衣 情侣 居家 礼盒">
+          <div class="imgwrap"><img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=600&q=70" alt="情侣居家睡衣批发款，柔软面料与宽松版型的家居系列" loading="lazy" width="600" height="800"></div>
+          <div class="content">
+            <span class="badge">情侣睡衣</span>
+            <h3>冰丝情侣睡衣两件套</h3>
+            <p class="desc">冰丝面料透气不闷，男女同系列配色，适合组合礼盒销售。</p>
+            <p class="price">¥32.0 <small>起 / 套</small></p>
+            <div class="actions">
+              <button class="mini like" type="button">点赞 <b>74</b></button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="塑形内衣" data-tags="塑形 收腰 提臀 功能">
+          <div class="imgwrap"><img src="https://images.unsplash.com/photo-1584865288642-42078afe6942?auto=format&fit=crop&w=600&q=70" alt="收腰塑形内衣拿货款，功能型结构适合门店主推" loading="lazy" width="600" height="800"></div>
+          <div class="content">
+            <span class="badge">塑形内衣</span>
+            <h3>高腰收腹塑形连体衣</h3>
+            <p class="desc">四排扣承托与提臀剪裁，功能卖点明确，适合门店主推。</p>
+            <p class="price">¥29.5 <small>起 / 件</small></p>
+            <div class="actions">
+              <button class="mini like" type="button">点赞 <b>112</b></button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="丝袜配饰" data-tags="丝袜 配饰 引流 连带">
+          <div class="imgwrap"><img src="https://images.unsplash.com/photo-1503944583220-79d8926ad5e2?auto=format&fit=crop&w=600&q=70" alt="丝袜配饰货源，作为情趣内衣搭配件提升客单连带" loading="lazy" width="600" height="800"></div>
+          <div class="content">
+            <span class="badge">丝袜配饰</span>
+            <h3>网眼提花丝袜组合</h3>
+            <p class="desc">三种花纹可选，单价低、易组合，是提升连带率的引流款。</p>
+            <p class="price">¥5.8 <small>起 / 双</small></p>
+            <div class="actions">
+              <button class="mini like" type="button">点赞 <b>63</b></button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="礼盒套装" data-tags="礼盒 套装 节点 营销">
+          <div class="imgwrap"><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=600&q=70" alt="礼盒装情趣内衣套装，成套包装适合节点营销拿货" loading="lazy" width="600" height="800"></div>
+          <div class="content">
+            <span class="badge">礼盒套装</span>
+            <h3>缎面睡裙礼盒三件套</h3>
+            <p class="desc">含睡裙、眼罩与束袋，礼盒可定制贴纸，节点营销转化更高。</p>
+            <p class="price">¥45.0 <small>起 / 套</small></p>
+            <div class="actions">
+              <button class="mini like" type="button">点赞 <b>154</b></button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="蕾丝系列" data-tags="蕾丝 网纱 性感 新款">
+          <div class="imgwrap"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=600&q=70" alt="网纱蕾丝新款情趣内衣，适合网店上新拿货" loading="lazy" width="600" height="800"></div>
+          <div class="content">
+            <span class="badge">蕾丝系列</span>
+            <h3>网纱蕾丝吊带睡裙</h3>
+            <p class="desc">双层网纱不透肉，吊带可调节，上新节奏快的网店常备款。</p>
+            <p class="price">¥23.9 <small>起 / 件</small></p>
+            <div class="actions">
+              <button class="mini like" type="button">点赞 <b>88</b></button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="制服角色" data-tags="角色 扮演 校服 主题">
+          <div class="imgwrap"><img src="https://images.unsplash.com/photo-1475180098004-ca77a66827be?auto=format&fit=crop&w=600&q=70" alt="校园主题角色扮演情趣内衣货源，情趣内衣拿货网站特色款" loading="lazy" width="600" height="800"></div>
+          <div class="content">
+            <span class="badge">制服角色</span>
+            <h3>学院风百褶套装</h3>
+            <p class="desc">百褶裙配蝴蝶结领结，尺码偏常规，适合主题内容带货。</p>
+            <p class="price">¥24.2 <small>起 / 套</small></p>
+            <div class="actions">
+              <button class="mini like" type="button">点赞 <b>71</b></button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="塑形内衣" data-tags="塑形 束腰 承托 大码">
+          <div class="imgwrap"><img src="https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=600&q=70" alt="大码承托型塑形内衣批发款，尺码齐全便于门店补货" loading="lazy" width="600" height="800"></div>
+          <div class="content">
+            <span class="badge">塑形内衣</span>
+            <h3>大码承托束腰款</h3>
+            <p class="desc">覆盖 XL–4XL，加宽肩带减轻压肩，尺码齐全便于门店补货。</p>
+            <p class="price">¥27.6 <small>起 / 件</small></p>
+            <div class="actions">
+              <button class="mini like" type="button">点赞 <b>102</b></button>
+              <button class="mini save" type="button">收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState" hidden>没有匹配的货款，试试更换标签或关键词，例如“蕾丝”“礼盒”。</div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">拿货流程</span>
+        <h2>从选品到补货，四步完成拿货</h2>
+        <p>情趣内衣拿货网站的流程尽量压缩沟通成本：选款、确认阶梯价、下单出库、售后补单。首次合作的买家可以选择少量试单，确认版型与尺码后再放量，避免压货风险。</p>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>选款与试单</h3><p>在货款列表按品类或关键词筛出目标款，记录收藏清单，先下 3 件起的小单验证上身效果与包装质量。</p></div>
+        <div class="step"><h3>确认阶梯价</h3><p>单款数量、混批件数与包装方式均会影响单价。客服会按你的渠道结构给出对应的阶梯报价与运费方案。</p></div>
+        <div class="step"><h3>下单与出库</h3><p>仓库按款号配货，逐件质检后打包。支持整手打包、混批发货，也可对接一件代发直接发往终端地址。</p></div>
+        <div class="step"><h3>补单与售后</h3><p>热销款长期留档在产，补单可直接沿用原款号；出现尺码错发、明显瑕疵等情况按平台规则快速处理。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="dropship">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow" style="display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--brand);background:var(--brand-soft);padding:.25rem .7rem;border-radius:99px;margin-bottom:.7rem">一件代发</span>
+        <h2>不压库存：一件代发如何适配不同渠道</h2>
+        <p>很多新入行的卖家担心库存压力。情趣内衣拿货网站提供的一件代发模式，让订单在系统内自动流转：买家付款后，货源订单同步到仓库，24 小时内完成拣货与出单，物流单号回传至店铺后台，卖家无需囤货即可上架销售。</p>
+        <p>对直播团队而言，代发解决的是“爆款突发订单”的履约问题；对社群与私域卖家而言，代发降低了资金占用，让你们把精力放在内容与选品上。对于已经稳定的门店，则建议在使用代发测试新品的同���，对成熟款做适量备货以压低单件成本。</p>
+        <div class="info-card">
+          <ul class="info-list">
+            <li><strong>订单同步：</strong>支持与主流店铺后台对接，也支持表格批量导入。</li>
+            <li><strong>发货包装：</strong>默认中性包装，可加印店铺卡片，避免不必要的品牌露出。</li>
+            <li><strong>运费策略：</strong>按目的地分区计费，满件数可享包邮或运费补贴。</li>
+            <li><strong>退换说明：</strong>代发订单的退换按终端买家诉求处理，仓库支持二次质检。</li>
+          </ul>
+        </div>
+      </div>
+      <figure style="border-radius:20px;overflow:hidden;box-shadow:var(--shadow);background:#fff">
+        <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=900&q=70" alt="情趣内衣拿货网站仓库打包发货场景，支撑一件代发业务" loading="lazy" width="900" height="640">
+      </figure>
+    </div>
+  </section>
+
+  <section id="quality">
+    <div class="wrap split">
+      <figure style="border-radius:20px;overflow:hidden;box-shadow:var(--shadow);background:#fff">
+        <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=900&q=70" alt="情趣内衣面料与做工细节检查，体现源头货源质检标准" loading="lazy" width="900" height="640">
+      </figure>
+      <div>
+        <span class="eyebrow" style="display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--brand);background:var(--brand-soft);padding:.25rem .7rem;border-radius:99px;margin-bottom:.7rem">品质与售后</span>
+        <h2>选货之外，更在意出货稳定</h2>
+        <p>内衣类目对体感与尺码极为敏感，任何一次版型偏差都可能直接影响复购。情趣内衣拿货网站在上架前会对款式做面料手感、缝线密度、扣件牢固度三项基础核验，并把常见偏差记录在款号备注中，方便买家提前判断适用人群。</p>
+        <p>售后方面，平台明确区分“质量问题”与“非质量问题”：错发、破洞、明显色差等情况由货源方承担；尺码选购偏差、主观喜好变化等则由买家按店铺规则自行处理。清晰的边界能减少争议，也让长期合作更顺畅。</p>
+        <div class="quotes">
+          <div class="quote"><p>“之前最怕压货，现在用小单试水再放量，几乎没出现过滞销。” </p><cite>—— 女装网店店主</cite></div>
+          <div class="quote"><p>“代发的出单速度比较稳，直播间临场加单也能跟得上。” </p><cite>—— 直播选品团队</cite></div>
+          <div class="quote"><p>“尺码跨度做得全，大码款补货不用来回问有没有货。” </p><cite>—— 实体门店采购</cite></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于情趣内衣拿货网站的常见疑问</h2>
+        <p>整理自新老买家的高频提问，涉及起订量、价格、代发与售后等。若还有未覆盖的问题，可通过页面底部入口联系我们。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>情趣内衣拿货网站的起订量和拿货价怎么算？</summary>
+          <p>常规款支持 3 件起拿，混批按款式数量累计计算阶梯价；整手打包的单价通常更低。特殊工艺或定制包装款起订量会更高，具体以商品页的阶梯表与客服确认为准。</p>
+        </details>
+        <details class="faq-item">
+          <summary>支持一件代发吗？订单怎么同步？</summary>
+          <p>支持。平台提供店铺后台对接与表格导入两种同步方式，订单支付后 24 小时内出单，物流信息回传，默认使用中性包装。</p>
+        </details>
+        <details class="faq-item">
+          <summary>拿货图片和详情能直接使用吗？</summary>
+          <p>平台提供的基础图文素材可用于店铺展示，部分款式支持申请主图差异化素材。使用前请确认款号一致，避免图文与实物不符引发纠纷。</p>
+        </details>
+        <details class="faq-item">
+          <summary>尺码和版型与描述不一致怎么处理？</summary>
+          <p>若属于错发尺码、破洞、明显色差等质量问题，可在收货后按平台规则提交凭证申请处理；主观尺码偏好建议在拿货前参考款号备注中的版型说明。</p>
+        </details>
+        <details class="faq-item">
+          <summary>长期补单热门款能保证货期稳定吗？</summary>
+          <p>平台会为被高频复购的款式保留产线档期，并在款号页标注在产状态。旺季前后建议提前沟通补货计划，避免临时下单造成排期延后。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把你的选品单发过来，先拿一份拿货价目</h2>
+        <p>告诉我们你的渠道类型、目标客群与预估月销量，我们会按合适的阶梯给出报价与主推款建议。首次合作可先用小单验证版型与包装，再逐步放量。</p>
+        <div style="display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap">
+          <button class="btn btn-ghost" id="openContact" type="button">填写合作需求</button>
+          <a class="btn btn-ghost" href="#products">回看热销货源</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>情趣内衣拿货网站</h3>
+        <p style="color:#c8b3c2;font-size:.86rem">专注 B2B 源头批发的内衣拿货平台，覆盖蕾丝、制服、睡衣、塑形与礼盒等品类，提供一件代发与厂家直供服务，助力中小卖家轻库存运营。</p>
+      </div>
+      <div>
+        <h3>货源导航</h3>
+        <ul>
+          <li><a href="#categories">货源品类</a></li>
+          <li><a href="#products">热销货款</a></li>
+          <li><a href="#process">拿货流程</a></li>
+          <li><a href="#dropship">一件代发</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>合作支持</h3>
+        <ul>
+          <li><a href="#quality">品质与售后</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+          <li><a href="#main">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>站点信息</h3>
+        <ul>
+          <li>服务时间：周一至周六 9:00–21:00</li>
+          <li>发货地：多个仓库分区域就近出库</li>
+          <li>内容更新：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 情趣内衣拿货网站 · 本页仅作行业与货源信息展示</span>
+      <span>披着柔软面料的功能与生意经</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+  <div class="modal-box">
+    <button class="close" id="closeContact" type="button" aria-label="关闭">×</button>
+    <h3 id="contactTitle">合作需求登记</h3>
+    <p style="font-size:.9rem">填写后我们会按渠道类型给出对应的拿货价目与主推款建议。</p>
+    <form id="contactForm">
+      <label style="display:block;font-size:.86rem;font-weight:700;margin:.5rem 0 .2rem">渠道类型</label>
+      <select name="channel" style="width:100%;padding:.55rem;border:1px solid var(--line);border-radius:9px;font-size:.9rem">
+        <option>网店</option>
+        <option>直播团队</option>
+        <option>实体门店</option>
+        <option>社群 / 私域</option>
+      </select>
+      <label style="display:block;font-size:.86rem;font-weight:700;margin:.7rem 0 .2rem">关注品类</label>
+      <input name="cat" type="text" placeholder="例如：蕾丝系列、礼盒套装" style="width:100%;padding:.55rem;border:1px solid var(--line);border-radius:9px;font-size:.9rem">
+      <label style="display:block;font-size:.86rem;font-weight:700;margin:.7rem 0 .2rem">联系方式</label>
+      <input name="contact" type="text" placeholder="电话 / 微信" style="width:100%;padding:.55rem;border:1px solid var(--line);border-radius:9px;font-size:.9rem">
+      <button class="btn btn-primary" type="submit" style="margin-top:1rem;width:100%;justify-content:center">提交需求</button>
+    </form>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var grid=document.getElementById('productGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var catCards=Array.prototype.slice.call(document.querySelectorAll('.cat-card'));
+  var resultNote=document.getElementById('resultNote');
+  var emptyState=document.getElementById('emptyState');
+  var searchInput=document.getElementById('q');
+  var searchForm=document.getElementById('searchForm');
+  var currentCat='全部';
+  var currentQuery='';
+
+  function applyFilter(){
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=(currentCat==='全部')||card.dataset.cat===currentCat;
+      var text=(card.dataset.tags+' '+card.textContent).toLowerCase();
+      var qOk=(currentQuery==='')||text.indexOf(currentQuery)>-1;
+      var ok=catOk&&qOk;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    resultNote.textContent='共 '+shown+' 款货源'+(currentCat==='全部'?'':' · 当前分类：'+currentCat)+(currentQuery?' · 关键词：'+currentQuery:'');
+    emptyState.hidden=shown>0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.dataset.filter;
+      catCards.forEach(function(cc){cc.classList.toggle('active',cc.dataset.cat===currentCat);});
+      applyFilter();
+    });
+  });
+
+  catCards.forEach(function(cc){
+    cc.addEventListener('click',function(){
+      currentCat=cc.dataset.cat;
+      chips.forEach(function(c){c.classList.toggle('active',c.dataset.filter===currentCat);});
+      catCards.forEach(function(x){x.classList.toggle('active',x===cc);});
+      applyFilter();
+      document.getElementById('products').scrollIntoView({behavior:'smooth'});
+    });
+  });
+
+  searchForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    currentQuery=searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+  searchInput.addEventListener('input',function(){
+    currentQuery=searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('button');
+    if(!btn)return;
+    if(btn.classList.contains('like')){
+      var num=btn.querySelector('b');
+      var liked=btn.classList.toggle('liked');
+      var base=parseInt(btn.dataset.base||num.textContent,10);
+      num.textContent=base+(liked?1:0);
+      if(!btn.dataset.base)btn.dataset.base=base;
+      showToast(liked?'已点赞该款货源':'已取消点赞');
+    }
+    if(btn.classList.contains('save')){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入选品收藏':'已移出收藏');
+    }
+    if(btn.classList.contains('copy')){
+      var url=location.href.split('#')[0]+'#products';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('货款链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    }
+  });
+
+  var modal=document.getElementById('contactModal');
+  var openBtn=document.getElementById('openContact');
+  var closeBtn=document.getElementById('closeContact');
+  openBtn.addEventListener('click',function(){modal.classList.add('open');});
+  closeBtn.addEventListener('click',function(){modal.classList.remove('open');});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('open');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modal.classList.remove('open');});
+  document.getElementById('contactForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    modal.classList.remove('open');
+    showToast('需求已提交，我们将按渠道类型回传拿货价目');
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
